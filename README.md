@@ -15,7 +15,7 @@ Connectivity**
 
 *An integrated prototype that combines live visual fruit-condition
 screening with environmental sensing and cloud-connected hardware
-alerts.*
+alerts.*:::
 ------------------------------------------------------------------------
 </div>
 
