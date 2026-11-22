@@ -18,6 +18,7 @@ screening with environmental sensing and cloud-connected hardware
 alerts.*
 ------------------------------------------------------------------------
 </div>
+
 ## Contents
 
 -   [Project overview](#project-overview)
