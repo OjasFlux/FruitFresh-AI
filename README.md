@@ -1,4 +1,5 @@
-::: {align="center"}
+<div align="center">
+  
 # FruitFresh-AI
 
 ### AI-Powered Fruit Condition Monitoring & IoT Alert System
@@ -15,10 +16,8 @@ Connectivity**
 *An integrated prototype that combines live visual fruit-condition
 screening with environmental sensing and cloud-connected hardware
 alerts.*
-:::
-
 ------------------------------------------------------------------------
-
+</div>
 ## Contents
 
 -   [Project overview](#project-overview)
