@@ -622,9 +622,7 @@ Add a `LICENSE` file only after choosing the license that applies to
 this project. Until then, no license is implied by this README.
 
 ------------------------------------------------------------------------
-
-::: {align="center"}
+ 
 **FruitFresh-AI**\
 *Combining computer vision and connected sensing for fruit-condition
 monitoring.*
-:::
