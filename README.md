@@ -556,25 +556,7 @@ the device.
 > communication flows. Confirm which firmware is installed before
 > changing credentials or troubleshooting connectivity.
 
-## Security checklist
-
--   [ ] Keep `.env` out of Git.
--   [ ] Keep `firmware/secrets.h` out of Git.
--   [ ] Commit only `.env.example` and `secrets.example.h` files with
-    placeholders.
--   [ ] Rotate any API key exposed in screenshots, logs, commits, or
-    public files.
--   [ ] Keep Roboflow and Adafruit IO secrets out of browser-delivered
-    React code.
--   [ ] If using client-managed Settings, protect it with a strong
-    administrator password.
--   [ ] Keep the Render API token exclusively on the backend.
--   [ ] Use a private device token for the Settings-bridge firmware.
--   [ ] Configure TLS certificate validation for ESP8266 HTTPS
-    connections before production or commercial use.
-
 ## Troubleshooting
-
   ------------------------------------------------------------------------------
   Problem                             What to check
   ----------------------------------- ------------------------------------------
